@@ -1,0 +1,28 @@
+# Environment & secrets
+.env
+*.env
+!.env.example
+!dashboard/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+
+# Runtime logs & trade state
+*.log
+*.jsonl
+state/heartbeat.json
+state/.restart
+state/history/
+
+# Node / Next.js dashboard
+dashboard/node_modules/
+dashboard/.next/
+
+# OS
+.DS_Store

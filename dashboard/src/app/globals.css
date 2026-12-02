@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { background: #0d0f14; color: #e2e8f0; }
+body { font-family: 'Inter', system-ui, sans-serif; font-size: 14px; line-height: 1.4; min-height: 100vh; }
+
+/* Scrollable card body — used by hypothesis log */
+.scroll-body { max-height: 320px; overflow-y: auto; }
+
+/* Sticky thead inside table-wrap */
+.table-wrap { overflow-x: auto; }
+.table-wrap thead th {
+  position: sticky; top: 0; background: #12151d; z-index: 1;
+  cursor: pointer; user-select: none;
+}
+
+/* Tooltip for [data-tip] */
+[data-tip] { position: relative; cursor: help; border-bottom: 1px dotted #475569; }
+[data-tip]:hover::after {
+  content: attr(data-tip);
+  position: absolute; bottom: 130%; left: 50%; transform: translateX(-50%);
+  background: #000; color: #e2e8f0; padding: 6px 10px; border-radius: 6px;
+  font-size: 10px; white-space: nowrap; font-weight: 400; letter-spacing: 0;
+  text-transform: none; border: 1px solid #2a3045; z-index: 5;
+}

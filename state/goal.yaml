@@ -1,0 +1,36 @@
+asset:
+  binance:
+    - "BTC/USDC"
+    - "ETH/USDC"
+    - "BNB/USDC"
+    - "DOGE/USDC"
+    - "ADA/USDC"
+    - "SOL/USDC"
+  ibkr:
+    - "SPY"
+    - "QQQ"
+    - "NVDA"
+    - "AAPL"
+
+exchange:              "binance"          # binance only — IBKR paused (account not ready)
+target_return_30d:     0.10              # success ceiling
+max_drawdown:          0.08              # failure floor
+min_sharpe:            2.0               # quality bar
+failure_below:         -0.04             # score floor — steeply negative below this
+
+# ── Reflection rate-limiting (Fix #5) ──────────────────────────────────────
+# Prevent mutation death spiral. Rules:
+#   1. Minimum 100 closed trades before ANY reflection fires (was 20).
+#   2. Minimum 7 calendar days between reflections (cooldown enforced in reflect.py).
+# Together: at ~2 trades/day paper pace → first reflection earliest day 50.
+# In live mode at 1 trade/day → first reflection at day 100.
+# This prevents overfitting on noise signals and stabilizes the strategy.
+reflection_every:         100           # trade threshold (was 20 — caused 28 mutations in 2.5 days)
+reflection_timeout_days:  30            # max days before forced reflection (safety net)
+reflection_cooldown_days: 7             # minimum calendar days between reflections (enforced in reflect.py)
+one_variable_only:        true          # scientific-method guardrail — never change >1 var per cycle
+
+ibkr_instruments:
+  options_enabled:     true
+  options_style:       "defined_risk"    # long calls/puts + vertical spreads only
+  naked_selling:       false             # hard off — never overridden by Hermes

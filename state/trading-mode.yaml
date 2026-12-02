@@ -1,0 +1,9 @@
+trading_mode: paper
+capital_usdc: 0
+binance_enabled: false
+paper_trading: true
+
+risk:
+  per_trade_pct: 0.5
+  daily_loss_limit_pct: 1.0
+  max_drawdown_pct: 8.0
