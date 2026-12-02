@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/banner.jpg" alt="Hermes Trading Agent" width="100%" />
+</p>
+
 # Hermes Trading Agent
 
 [![CI](https://github.com/deadheadtn/hermes-trading-public/actions/workflows/ci.yml/badge.svg)](https://github.com/deadheadtn/hermes-trading-public/actions/workflows/ci.yml)
