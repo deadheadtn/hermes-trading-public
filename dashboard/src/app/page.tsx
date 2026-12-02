@@ -270,7 +270,7 @@ export default function Page() {
             )}
             <a
               className="text-text-faint hover:text-accent transition-colors"
-              href="https://github.com/deadheadtn/Hermes-trading"
+              href="https://github.com/deadheadtn/hermes-trading-public"
               target="_blank"
               rel="noreferrer"
             >
