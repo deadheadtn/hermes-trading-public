@@ -6,7 +6,7 @@
 
 [![CI](https://github.com/deadheadtn/hermes-trading-public/actions/workflows/ci.yml/badge.svg)](https://github.com/deadheadtn/hermes-trading-public/actions/workflows/ci.yml)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)
-![Next.js 14](https://img.shields.io/badge/dashboard-Next.js%2014-black.svg)
+![Next.js 15](https://img.shields.io/badge/dashboard-Next.js%2015-black.svg)
 ![FastAPI](https://img.shields.io/badge/API-FastAPI-009688.svg)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
@@ -46,7 +46,7 @@ hermes-trading-public/
 │   ├── backtest.py             # Historical backtester & parameter optimization
 │   ├── reflect.py              # Automated trade review & hypothesis generation
 │   └── adapters/               # binance.py, ibkr.py, ibkr_options.py, price.py, macro.py, news.py, onchain.py
-├── dashboard/                  # Next.js 14 + Tailwind CSS + Chart.js live UI
+├── dashboard/                  # Next.js 15 + Tailwind CSS + Chart.js live UI
 ├── state/                      # goal.yaml, strategy.yaml, trading-mode.yaml
 ├── supabase/migrations/        # Optional Postgres schema for remote persistence
 ├── scripts/go_live_check.py    # Pre-flight validation gate against state/goal.yaml
